@@ -30,3 +30,20 @@ Both quantitative and qualitative study was performed with the students, teacher
 - Classrooms need to be provided with smartphones, in the study a group of 5 students had to share one phone.
 - They did not address the parents concern about children wasting time on phones.
 - Quantitative study was conducted by evaluating test results of “preschool” students.
+
+
+# 3. **[Augmented Reality for Education; AR Children’s Book](https://ieeexplore.ieee.org/document/8929565)** 
+In summary, the study was about to offer Bangladeshi students of age 4-5 fundamental education of learning about Bengali and English alphabets more excitingly and enjoyably using AR-based application. The aim of developing this application was to encourage kids to learn and grow an enjoyable learning process. According to their specific pattern, the app's name was "AR Children's Book," which shows each alphabet's three-dimensional object. The application also offered the students to scan various fruits' pictures and display a 3D fruit object that can be viewed from multiple directions. The application also came with some interactive audio features that enhance the students learning ability. The tools and software which were used to build the application are as follows: 
+- AR- Vuforia Software Development Kit (SDK)
+- Unity Game Engine (to develop 3D application)
+- C Sharp (as a scripting language for Unity Engine)
+- Blender 3D (for designing 3D objects)
+The application provided users with two different user interfaces for both the English & Bangla version even though they have the same functionality. The app was mainly object-based, which means the user must scan almost similar-looking objects to view the 3D object in the app's camera interface.
+### Positive outcomes of the study
+- Creates learning engaging and exciting through the application.
+- Introduce children to new and advanced technologies from an early age.
+- Enhances children's natural learning process and motivates them to learn and explore different things.
+- Assures them that mobile phones have not only entertainment purposes but also learning objectives.
+### Shortcomings of the study
+- Requires device with specific requirements to run the application.
+- Students of that age group may face complications operating the application.
