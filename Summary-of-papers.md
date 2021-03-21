@@ -1,1 +1,0 @@
-[Paper reviews ](https://docs.google.com/document/d/1iH8UR6ESkkZk4M8ngqNF5oBk4-BnuvqG1je8KX5BNoA/edit)
