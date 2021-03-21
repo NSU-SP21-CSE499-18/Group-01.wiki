@@ -62,13 +62,13 @@ In this paper, the authors tried to portray a generalized approach in designing 
 - The server will communicate with the app using the HTTP protocol.
 - The communication starts as the app sends a POST request to the server with the picture of the front cover of the book in it.
 - The server then finds the XML file associated with the book and reads all the contents(URLs, logic between trigger and content, types of interactions)in it.
-- Upon reading the XML file the server converts it to a JASON file and responds back to the app with that JASON file using the Newtonsoft library. This process will be what causes the manipulation of information on the app.
+- Upon reading the XML file the server converts it to a JSON file and responds back to the app with that JSON file using the Newtonsoft library. This process will be what causes the manipulation of information on the app.
 ### Content download and instruction module:
 - All contents and triggers are downloaded using the Unity native class ”WWW” and then stored in the application’s PersistentPath, with the name according to its ”id”. This is done through the use of the Trilib library.
 - For all “object” type contents in the PersistentPath, a GameObject is created and all its properties are assigned to it(scale, position, rotation).
  
 ### Data persistence module
-- After receiving the JASON file the app will create a root directory for the book’s experience using the book id.
+- After receiving the JSON file the app will create a root directory for the book’s experience using the book id.
 - As soon as the directory is created, the response from the server will be stored in it in the form of an encrypted file in the extension [book_id].dat using the AesEncryptor library.
 - Every time the app starts, a book list is created in run-time by reading all the .dat files in the app’s PersistentPath.
 When the user starts to download the experience of a book, all the contents and triggers are downloaded and stored in the PersistencePath.
