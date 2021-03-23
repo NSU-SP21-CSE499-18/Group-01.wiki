@@ -74,13 +74,13 @@ When the user starts to download the experience of a book, all the contents and 
 
 # 5. **[Augmented Reality in Education: Current Technologies and the Potential for Education](https://www.sciencedirect.com/science/article/pii/S1877042812023907)**
 In this paper, the authors introduced AR technologies aspects and their encouraging potential in education and learning. In short, the authors described the technology thoroughly and the possible impact of AR technology in educational sectors. The combination of AR technology with educational content creates new types of automated applications. It acts to enhance the effectiveness and attractiveness of teaching and learning for students in real-life scenarios. Augmented Reality is a new medium, combining aspects from ubiquitous computing, tangible computing, and social computing. Augmented Reality has the power to change how we use computers and mobile devices.
-##AR Technology in a nutshell: 
+### AR Technology in a nutshell: 
 Augmented Reality provides a composite view for the user with a combination of the user's actual scene and computer-generated virtual scenes. It augments
 the real-world by engaging an ordinary place, space, thing, or event in a partly unmediated way. According to Azuma (author of 'A Survey of Augmented Reality" paper), Augmented Reality must have three characteristics: combining the real and virtual worlds, having real-time interaction with the user, and is being registered in a 3D space.
-##Technologies for Augmented Reality Systems:
--Head-Mounted Displays: This is a kind of display worn on the head or as part of a helmet. It has a small display optic in front of one or each eye.
--Handheld Displays: Handheld displays are mainly small computing devices such as mobile or tables.
--Pinch Gloves: Gestures can grab a virtual object and provide a reliable and low-cost method of recognizing natural gestures.
-##Augmented Reality in Education:
+### Technologies for Augmented Reality Systems:
+- Head-Mounted Displays: This is a kind of display worn on the head or as part of a helmet. It has a small display optic in front of one or each eye.
+- Handheld Displays: Handheld displays are mainly small computing devices such as mobile or tables.
+- Pinch Gloves: Gestures can grab a virtual object and provide a reliable and low-cost method of recognizing natural gestures.
+### Augmented Reality in Education:
 Augmented Reality has already been used in military, robotic, manufacturing, maintenance and repair applications, consumer design, etc. This implies that AR has so much potential in terms of human learning and education. An impressive application of this technology is in augmented reality textbooks. These books are printed typically but point a camera to the book brings visualizations and interactions designed. This technology allows any existing textbook to be developed into an augmented reality edition after publication. In this way, printed book pages, textbooks will become dynamic sources of information.
 
