@@ -104,3 +104,17 @@ In this paper, the authors talk about the strengths and the shortcomings of both
 - Plane Detection: AR-Core searches for groups of key points in a scene that can be used to render horizontal and vertical planes. It can also detect the boundaries of each plane.
 - Image Tracking: For this feature to work an image has to be pre-installed in the app so that when the camera hovers over that designated image, it can keep track of the image and render the associated virtual 3D object on it.
 - Object Detection: AR-Core can only detect 2D markers whereas AR-Kit can detect both 2D and 3D markets.
+
+# 7. **[Bornomala AR-bengali learning experience using augmented reality](https://dl.acm.org/doi/10.1145/3236112.3236138)** 
+Bornomala AR is an android application specifically designed for teaching children Bengali vowels (“Shorborno”). The study greatly focuses on conducting a qualitative analysis of the participants' feedback in answering two research questions- 
+- How much effort the working parents of Bangladesh put to teach the alphabets of their native language to their children (3 to 5 years old). 
+- How this AR Application can excel in the self-learning process of the native alphabets of this focus age group of children.
+
+The application itself is very simple- pointing to an image of Bengali vowels it would show a 3D rendered view and an example object of the vowel and play a pre-recorded audio clip. Survey for the qualitative study was conducted in two stages. First, working parents (**mostly rickshaw pullers, garment workers, day labourers**) were interviewed on the overview of how they teach their children at home. Second, two groups of underrepresented preschool students were taught Bengali vowels- one with conventional way and the other with Bornomala App. The first survey showed that 75% of parents expect their children to learn Bengali vowels on their own and cannot make time to teach them. The second survey found that children performed 17% better with the inclusion of AR apps to learn on their own. 
+
+### Positive outcomes of the study
+- Qualitative study with the inclusion of minority communities (working parents- rickshaw pullers, garment workers, maids; students- less privileged preschool students) as participants.
+- Focus on a particular goal- safeguarding Bengali language by making it easy for children to learn Bengali Vowels on their own with an AR app.
+- Simple and lightweight AR app (Android Studio + Unity + Blender), that achieves the research goal gracefully.
+### Shortcomings of the study
+- Although participants for the qualitative survey were from less privileged segments of society, the study did not take into account the availability of Augmented Reality supported smartphones among them.
