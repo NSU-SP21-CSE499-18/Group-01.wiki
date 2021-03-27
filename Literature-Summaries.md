@@ -84,3 +84,23 @@ the real-world by engaging an ordinary place, space, thing, or event in a partly
 ### Augmented Reality in Education:
 Augmented Reality has already been used in military, robotic, manufacturing, maintenance and repair applications, consumer design, etc. This implies that AR has so much potential in terms of human learning and education. An impressive application of this technology is in augmented reality textbooks. These books are printed typically but point a camera to the book brings visualizations and interactions designed. This technology allows any existing textbook to be developed into an augmented reality edition after publication. In this way, printed book pages, textbooks will become dynamic sources of information.
 
+# 6.  **[ARKit and ARCore in serve to augmented reality:](https://www.researchgate.net/publication/344380817_ARKit_and_ARCore_in_serve_to_augmented_reality)**
+In this paper, the authors talk about the strengths and the shortcomings of both Apple’s ARkit and Google’s ARcore when it comes to designing an augmented reality application using these libraries. The authors also talk about the functionalities included in these libraries that will aid in making an augmented reality application for both IOS and Android platforms. Some of the relevant features of both the libraries are listed below:
+
+### AR-Kit (library for IOS app):
+- Tracking the smartphone’s position: The ARkit can detect the phone’s real-world position in real-time. This is done by using SDK in combination with the VIO (Virtual Internal Odometer) with data from the camera and the motion sensor of the smartphone.
+- Understanding the environment: With the help of AR-Kit, iPhones and iPads can identify the real-world horizontal and vertical planes/surfaces at real-time. Which can be used for the realistic integration of virtual objects.
+- Static 2D image recognition: 2D images can be stored in the application, later to be detected in the environment for displaying superimposed virtual information on these images. 
+- Plane Detection: ARkit can detect a plane by extracting and tracking the scene at the point of interest.
+- Image Tracking: It can detect static or dynamic images in a scene. After detecting the image (trigger) it can render a 3d object over it. The 3d object shall be stored in the application beforehand.
+- Tracking of moving images in the scene: This feature allows the virtual-object inserted on a detected image to be tracked. It can follow the moving image in the scene. 
+- Save a map of the environment: It allows the user to save the first augmented-reality experience in an unknown environment. All the experiences associated with the experience can be saved on a card. This card can later be used to reload the AR experiences when the user is in the same environment. This will cause the detection and tracking process to be optimized. 
+- AR-Kit 3D file support: AR-Kit supports several 3D formats. Some of which are: [.abc], [.usd], [.usda/.usdc], [.usdz], [.ply], [.stl]. Other than these 22 more file types are compatible with AR-Kit
+
+### AR-Core (library for Android app):
+- Tracking the position of the phone: The AR-Core uses the IMU (Inertial Measurement Unit) sensor to determine the position and orientation of the device. It also uses the camera to detect the charismatics points of a scene for the proper positioning of the virtual objects.
+- Understanding the environment: AR-Core uses multiple different sensors along with the sensors used in tracking the phone’s orientation to detect a horizontal surface. 
+- Brightness Estimator: This feature estimates the ambient light of the environment in order to ensure the perfect integration of 3D elements into the real world.
+- Plane Detection: AR-Core searches for groups of key points in a scene that can be used to render horizontal and vertical planes. It can also detect the boundaries of each plane.
+- Image Tracking: For this feature to work an image has to be pre-installed in the app so that when the camera hovers over that designated image, it can keep track of the image and render the associated virtual 3D object on it.
+- Object Detection: AR-Core can only detect 2D markers whereas AR-Kit can detect both 2D and 3D markets.
