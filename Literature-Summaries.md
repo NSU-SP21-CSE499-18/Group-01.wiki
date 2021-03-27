@@ -84,7 +84,7 @@ the real-world by engaging an ordinary place, space, thing, or event in a partly
 ### Augmented Reality in Education:
 Augmented Reality has already been used in military, robotic, manufacturing, maintenance and repair applications, consumer design, etc. This implies that AR has so much potential in terms of human learning and education. An impressive application of this technology is in augmented reality textbooks. These books are printed typically but point a camera to the book brings visualizations and interactions designed. This technology allows any existing textbook to be developed into an augmented reality edition after publication. In this way, printed book pages, textbooks will become dynamic sources of information.
 
-# 6.  **[ARKit and ARCore in serve to augmented reality:](https://www.researchgate.net/publication/344380817_ARKit_and_ARCore_in_serve_to_augmented_reality)**
+# 6.  **[ARKit and ARCore in serve to augmented reality](https://www.researchgate.net/publication/344380817_ARKit_and_ARCore_in_serve_to_augmented_reality)**
 In this paper, the authors talk about the strengths and the shortcomings of both Apple’s ARkit and Google’s ARcore when it comes to designing an augmented reality application using these libraries. The authors also talk about the functionalities included in these libraries that will aid in making an augmented reality application for both IOS and Android platforms. Some of the relevant features of both the libraries are listed below:
 
 ### AR-Kit (library for IOS app):
