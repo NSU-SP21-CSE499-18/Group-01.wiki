@@ -89,7 +89,7 @@ In this paper, the authors talk about the strengths and the shortcomings of both
 
 ### AR-Kit (library for IOS app):
 - Tracking the smartphone’s position: The ARkit can detect the phone’s real-world position in real-time. This is done by using SDK in combination with the VIO (Virtual Internal Odometer) with data from the camera and the motion sensor of the smartphone.
-- Understanding the environment: With the help of AR-Kit, iPhones and iPads can identify the real-world horizontal and vertical planes/surfaces at real-time. Which can be used for the realistic integration of virtual objects.
+- Understanding the environment: With the help of AR-Kit, iPhones and iPads can identify the real-world horizontal and vertical planes/surfaces in real-time. Which can be used for the realistic integration of virtual objects.
 - Static 2D image recognition: 2D images can be stored in the application, later to be detected in the environment for displaying superimposed virtual information on these images. 
 - Plane Detection: ARkit can detect a plane by extracting and tracking the scene at the point of interest.
 - Image Tracking: It can detect static or dynamic images in a scene. After detecting the image (trigger) it can render a 3d object over it. The 3d object shall be stored in the application beforehand.
