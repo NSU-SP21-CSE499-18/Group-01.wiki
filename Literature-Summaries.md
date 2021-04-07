@@ -138,3 +138,21 @@ The story page covered the storyline and illustration illustrating the story wit
 ### Shortcomings of the study
 - More activity and learning part are needed to improve the efficiency of the book.
 - Requires device with specific requirements to run the application. It also requires the exact storybook with markers to perform virtual augmentation.  
+
+
+# 9. **[Exploring in-service teachers’ acceptance of Augmented Reality](https://ieeexplore.ieee.org/abstract/document/8983725)** 
+In this research, the acceptance level of AR in education among six secondary school teachers in Mumbai, India were evaluated. The three core constructs of the Technology Acceptance Model- perceived usefulness, perceived ease of use and behavioral intention to use were taken as the evaluation criteria. A simple AR app was designed for understanding different properties like- vertices, edges, faces of complex geometric shapes. Additionally, the app had an option for teachers to incorporate their own lesson plans by defining goals and steps(teacher action-student response) and guiding questions.
+
+One-to-one interviews were performed with each teacher, asking questions regarding difficulties faced in their current method of teaching. Later the app was shown to the teachers and its perceived effectiveness was inquired. Although the teachers responded positively, valid concerns were also raised,
+- Necessity of pointing the phone towards markers(text-book page) while interacting. 
+- Access to offline and flexible lesson plans for teachers within the app.
+- Not able to give AR based home works or practice at home because not all students are privileged enough to own an adequate smartphone.
+
+### Positive outcomes of the study:
+- The study focused on teachers' acceptance rather than students, unlike most studies.
+- It provides the children early literacy education, which helps develop their emotions and how they think and use the language.
+- It establishes the foundation of reading and writing skills among the children.  
+
+### Shortcomings of the study
+- Both the number and variation of participants was too narrow. Only 6 urban teachers who were well acquainted with using smartphones and apps.
+- The interview questions were too leading, this may be the reason for such high positive feedback (100% teachers agreed to use the app right away, which is odd).   
