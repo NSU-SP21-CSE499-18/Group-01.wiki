@@ -119,14 +119,16 @@ The application itself is very simple- pointing to an image of Bengali vowels it
 ### Shortcomings of the study
 - Although participants for the qualitative survey were from less privileged segments of society, the study did not take into account the availability of Augmented Reality supported smartphones among them.
 
-# 8. **[An Interactive Mobile Augmented Reality Magical Playbook: Learning Number With The Thirsty Crow (https://www.sciencedirect.com/science/article/pii/S1877050913012209)** 
+# 8. **[An Interactive Mobile Augmented Reality Magical Playbook: Learning Number With The Thirsty Crow](https://www.sciencedirect.com/science/article/pii/S1877050913012209)** 
 In this study, an interactive mobile augmented reality application and playbook were offered for preschool children to
 learn numbers using old folklore literature. The application system mainly depends on four main components:
 - Camera:  For capturing the natural environment and tracking.
 - Mobile Device: To display the virtual augmentation
 - Natural Environment: Physical playbook in this case.
 - Markers: For tracking the target.
+
 The story page covered the storyline and illustration illustrating the story within that current page in the book. The marker page consists of a marker that representing each 3D character with animation within that current page. The AR application contains three display methods: HMD, handheld display (mobile devices), and monitor-based display. This application augments the 3D character, animation, and audio and provides the users with the narrator, which also works as guidance for the children. The user will interact with the book using their finger to count together with animation of the augmented 3D character on the book.
+
 ### Positive outcomes of the study:
 - An observational study was performed on the prototype to evaluate the research based on user feedback.
 - It provides the children early literacy education, which helps develop their emotions and how they think and use the language.
