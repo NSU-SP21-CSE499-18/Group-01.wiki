@@ -145,13 +145,12 @@ In this research, the acceptance level of AR in education among six secondary sc
 
 One-to-one interviews were performed with each teacher, asking questions regarding difficulties faced in their current method of teaching. Later the app was shown to the teachers and its perceived effectiveness was inquired. Although the teachers responded positively, valid concerns were also raised,
 - Necessity of pointing the phone towards markers(text-book page) while interacting. 
-- Access to offline and flexible lesson plans for teachers within the app.
+- Unavailability of resources- there were enough tablets for only two classrooms in the entire school.
 - Not able to give AR based home works or practice at home because not all students are privileged enough to own an adequate smartphone.
 
 ### Positive outcomes of the study:
 - The study focused on teachers' acceptance rather than students, unlike most studies.
-- It provides the children early literacy education, which helps develop their emotions and how they think and use the language.
-- It establishes the foundation of reading and writing skills among the children.  
+- Access to offline and flexible lesson plans for teachers within the app.  
 
 ### Shortcomings of the study
 - Both the number and variation of participants was too narrow. Only 6 urban teachers who were well acquainted with using smartphones and apps.
