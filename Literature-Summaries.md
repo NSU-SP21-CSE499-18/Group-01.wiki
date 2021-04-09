@@ -154,4 +154,50 @@ One-to-one interviews were performed with each teacher, asking questions regardi
 
 ### Shortcomings of the study
 - Both the number and variation of participants was too narrow. Only 6 urban teachers who were well acquainted with using smartphones and apps.
-- The interview questions were too leading, this may be the reason for such high positive feedback (100% teachers agreed to use the app right away, which is odd).   
+- The interview questions were too leading, this may be the reason for such high positive feedback (100% teachers agreed to use the app right away, which is odd).  
+
+
+# 10. **[ScholAR: a collaborative learning experience for rural schools using Augmented Reality application](https://ieeexplore.ieee.org/document/8590098)** 
+The research was conducted among students of a rural school in India with an AR app to visualize solid 3D geometric shapes. The markerless AR android app was built using Unity and ARCore SDK. The features of the app included- viewing and identifying different 3D shapes and their properties- faces, edges, vertices; building complex structure by using different shapes; quiz with audio response.  
+
+A primary investigation on three rural schools found that schools have scarcity of classrooms and study materials which made it compulsory for the students to collaborate. The school selected for this research is said to occasionally use projectors but mostly use blackboards only. In total 32 students were taken as participants, divided into two groups of 16 students. One group was taught using the AR app and the other in a traditional manner by the same teacher. Post-test was conducted with questions prepared with the help of the teacher, which tested the first three stages of Bloom’s Taxonomy- remember, understand and apply. The group taught using the AR app had better performance in the tests and also showed remarkable creativity in building structures using the taught 3D shapes with the app.  
+
+### Positive outcomes of the study
+- Participants were from minority group- rural school students.
+- Primary investigation was conducted to understand the problems- scarcity of resources which prompted students to share resources and coming up with a solution- AR apps which are effective when applied in collaboration.
+- Observational log was kept during the live study and by watching the recorded video. Later feedback of the participants was also taken.  
+### Shortcomings of the study
+- There were some inadequacies in the features- the app was in English which required researchers to translate to students continuously, 3D augmented shapes were not rotatable.  
+- Even though the participants were rural school students they were not under-privileged as the school had available smartphones and also said to occasionally use projectors.  
+
+
+# 11. **[Design and Development of Mobile Augmented Reality for Physics Experiment](https://link.springer.com/chapter/10.1007/978-981-13-1628-9_5)** 
+In this research an AR app for playing out Physics experiments was designed. The goal was to allow students, grow a proper understanding of physics topics by witnessing experiments in front of their eyes, without the hurdles of maintaining a physics lab. The features for the AR app were decided by consulting with experienced physics teachers. Animated 3D model of three electromagnetism experiments were selected as the marker-based augmented content. Different parts of the models could be manipulated by users based on the experiment. The app also had a quiz feature with audio feedback. Upon completion of the app students and teachers both responded positively to the addition of AR mobile apps in physics laboratory experiments.  
+
+### Positive outcomes of the study:
+- Features of the app were decided upon consultation with experienced teachers.  
+- Allowed students to observe experiments anywhere anytime by pointing the phone to a marker, which also made it unnecessary for schools to maintain expensive labs.  
+
+### Shortcomings of the study
+- A fixed marker designed for the app was required to initiate the AR animation.  
+- Feedback from the participants was not taken in a systematic way like previous studies.  
+
+
+# 12. **[ARTitser: A Mobile Augmented Reality in Classroom Interactive Learning Tool on Biological Science for Junior High School Students](https://dl.acm.org/doi/10.1145/3337682.3337700)** 
+In this research an iOS based augmented reality app was created to aid junior high school students in biology by visualizing biological figures in real life. Features of the app were determined by interviewing two biology course teachers and one class adviser. The app was built for iOS using Xcode along with other tools- ARKit, SceneKit, and SiriKit. Some mention worthy features of the app were,  
+- Teachers could upload reading material, subsequent 3D models of a biology figure and a quiz to the students.  
+- From the student’s perspective the app acted as a virtual teacher which would read aloud the reading material, launch the augmented 3D model in front of their eyes and finally present a quiz.  
+
+The existing method of teaching biology and their inadequacies were inquired from the teachers and students. Even though teachers used presentations, videos and other visual aids; participants noted many issues like- limited slides in presentations, necessity of high bandwidth for videos, outdated textbooks etc. After using the app participants feedback was for evaluation via a questionnaire in accordance with ISO/IEC 9126 (a software quality evaluation standard). The response showed high acceptance among the respondents- 30 students, 3 teachers and 2 IT administrators.    
+
+### Positive outcomes of the study:
+- Features of the app were decided upon consultation with course instructors about inadequacies of the traditional teaching methods.  
+- Option for teachers to provide study materials- reading material, 3D model and quiz to the students.  
+- Feedback questionnaire was designed following ISO/IEC 9126, a renowned International software quality evaluation standard.  
+
+### Shortcomings of the study
+- Participants were well-acquainted with the use of technology for studying such as- presentation slides, online videos.  
+- App runs on iOS based devices only.  
+
+
+  
