@@ -31,6 +31,7 @@ Both quantitative and qualitative study was performed with the students, teacher
 - They did not address the parents concern about children wasting time on phones.
 - Quantitative study was conducted by evaluating test results of “preschool” students.
 
+<br>
 
 # 3. **[Augmented Reality for Education; AR Children’s Book](https://ieeexplore.ieee.org/document/8929565)** 
 In summary, the study was about to offer Bangladeshi students of age 4-5 fundamental education of learning about Bengali and English alphabets more excitingly and enjoyably using AR-based application. The aim of developing this application was to encourage kids to learn and grow an enjoyable learning process. According to their specific pattern, the app's name was "AR Children's Book," which shows each alphabet's three-dimensional object. The application also offered the students to scan various fruits' pictures and display a 3D fruit object that can be viewed from multiple directions. The application also came with some interactive audio features that enhance the students learning ability. The tools and software which were used to build the application are as follows: 
@@ -49,6 +50,7 @@ The application provided users with two different user interfaces for both the E
 - Requires device with specific requirements to run the application.
 - Students of that age group may face complications operating the application.
 
+<br>
 
 # 4. **[Inpresso AR: a generic Augmented Book](https://ieeexplore.ieee.org/document/8955067)**
 In this paper, the authors tried to portray a generalized approach in designing a system that can be used to enhance the reading experience of paper-printed books with the help of augmented reality. The authors tried to break down the necessary abstractions required in order to build a system that can provide AR experience for multiple books. They broke down the system into four separate modules:
@@ -72,6 +74,8 @@ In this paper, the authors tried to portray a generalized approach in designing 
 - Every time the app starts, a book list is created in run-time by reading all the .dat files in the app’s PersistentPath.
 When the user starts to download the experience of a book, all the contents and triggers are downloaded and stored in the PersistencePath.
 
+<br>
+
 # 5. **[Augmented Reality in Education: Current Technologies and the Potential for Education](https://www.sciencedirect.com/science/article/pii/S1877042812023907)**
 In this paper, the authors introduced AR technologies aspects and their encouraging potential in education and learning. In short, the authors described the technology thoroughly and the possible impact of AR technology in educational sectors. The combination of AR technology with educational content creates new types of automated applications. It acts to enhance the effectiveness and attractiveness of teaching and learning for students in real-life scenarios. Augmented Reality is a new medium, combining aspects from ubiquitous computing, tangible computing, and social computing. Augmented Reality has the power to change how we use computers and mobile devices.
 ### AR Technology in a nutshell: 
@@ -83,6 +87,8 @@ the real-world by engaging an ordinary place, space, thing, or event in a partly
 - Pinch Gloves: Gestures can grab a virtual object and provide a reliable and low-cost method of recognizing natural gestures.
 ### Augmented Reality in Education:
 Augmented Reality has already been used in military, robotic, manufacturing, maintenance and repair applications, consumer design, etc. This implies that AR has so much potential in terms of human learning and education. An impressive application of this technology is in augmented reality textbooks. These books are printed typically but point a camera to the book brings visualizations and interactions designed. This technology allows any existing textbook to be developed into an augmented reality edition after publication. In this way, printed book pages, textbooks will become dynamic sources of information.
+
+<br>
 
 # 6.  **[ARKit and ARCore in serve to augmented reality](https://www.researchgate.net/publication/344380817_ARKit_and_ARCore_in_serve_to_augmented_reality)**
 In this paper, the authors talk about the strengths and the shortcomings of both Apple’s ARkit and Google’s ARcore when it comes to designing an augmented reality application using these libraries. The authors also talk about the functionalities included in these libraries that will aid in making an augmented reality application for both IOS and Android platforms. Some of the relevant features of both the libraries are listed below:
@@ -105,6 +111,8 @@ In this paper, the authors talk about the strengths and the shortcomings of both
 - Image Tracking: For this feature to work an image has to be pre-installed in the app so that when the camera hovers over that designated image, it can keep track of the image and render the associated virtual 3D object on it.
 - Object Detection: AR-Core can only detect 2D markers whereas AR-Kit can detect both 2D and 3D markets.
 
+<br>
+
 # 7. **[Bornomala AR-bengali learning experience using augmented reality](https://dl.acm.org/doi/10.1145/3236112.3236138)** 
 Bornomala AR is an android application specifically designed for teaching children Bengali vowels (“Shorborno”). The study greatly focuses on conducting a qualitative analysis of the participants' feedback in answering two research questions- 
 - How much effort the working parents of Bangladesh put to teach the alphabets of their native language to their children (3 to 5 years old). 
@@ -118,6 +126,8 @@ The application itself is very simple- pointing to an image of Bengali vowels it
 - Simple and lightweight AR app (Android Studio + Unity + Blender), that achieves the research goal gracefully.
 ### Shortcomings of the study
 - Although participants for the qualitative survey were from less privileged segments of society, the study did not take into account the availability of Augmented Reality supported smartphones among them.
+
+<br>
 
 # 8. **[An Interactive Mobile Augmented Reality Magical Playbook: Learning Number With The Thirsty Crow](https://www.sciencedirect.com/science/article/pii/S1877050913012209)** 
 In this study, an interactive mobile augmented reality application and playbook were offered for preschool children to
@@ -139,6 +149,7 @@ The story page covered the storyline and illustration illustrating the story wit
 - More activity and learning part are needed to improve the efficiency of the book.
 - Requires device with specific requirements to run the application. It also requires the exact storybook with markers to perform virtual augmentation.  
 
+<br>
 
 # 9. **[Exploring in-service teachers’ acceptance of Augmented Reality](https://ieeexplore.ieee.org/abstract/document/8983725)** 
 In this research, the acceptance level of AR in education among six secondary school teachers in Mumbai, India were evaluated. The three core constructs of the Technology Acceptance Model- perceived usefulness, perceived ease of use and behavioral intention to use were taken as the evaluation criteria. A simple AR app was designed for understanding different properties like- vertices, edges, faces of complex geometric shapes. Additionally, the app had an option for teachers to incorporate their own lesson plans by defining goals and steps(teacher action-student response) and guiding questions.
@@ -156,6 +167,7 @@ One-to-one interviews were performed with each teacher, asking questions regardi
 - Both the number and variation of participants was too narrow. Only 6 urban teachers who were well acquainted with using smartphones and apps.
 - The interview questions were too leading, this may be the reason for such high positive feedback (100% teachers agreed to use the app right away, which is odd).  
 
+<br>
 
 # 10. **[ScholAR: a collaborative learning experience for rural schools using Augmented Reality application](https://ieeexplore.ieee.org/document/8590098)** 
 The research was conducted among students of a rural school in India with an AR app to visualize solid 3D geometric shapes. The markerless AR android app was built using Unity and ARCore SDK. The features of the app included- viewing and identifying different 3D shapes and their properties- faces, edges, vertices; building complex structure by using different shapes; quiz with audio response.  
@@ -170,6 +182,7 @@ A primary investigation on three rural schools found that schools have scarcity 
 - There were some inadequacies in the features- the app was in English which required researchers to translate to students continuously, 3D augmented shapes were not rotatable.  
 - Even though the participants were rural school students they were not under-privileged as the school had available smartphones and also said to occasionally use projectors.  
 
+<br>
 
 # 11. **[Design and Development of Mobile Augmented Reality for Physics Experiment](https://link.springer.com/chapter/10.1007/978-981-13-1628-9_5)** 
 In this research an AR app for playing out Physics experiments was designed. The goal was to allow students, grow a proper understanding of physics topics by witnessing experiments in front of their eyes, without the hurdles of maintaining a physics lab. The features for the AR app were decided by consulting with experienced physics teachers. Animated 3D model of three electromagnetism experiments were selected as the marker-based augmented content. Different parts of the models could be manipulated by users based on the experiment. The app also had a quiz feature with audio feedback. Upon completion of the app students and teachers both responded positively to the addition of AR mobile apps in physics laboratory experiments.  
@@ -182,6 +195,7 @@ In this research an AR app for playing out Physics experiments was designed. The
 - A fixed marker designed for the app was required to initiate the AR animation.  
 - Feedback from the participants was not taken in a systematic way like previous studies.  
 
+<br>
 
 # 12. **[ARTitser: A Mobile Augmented Reality in Classroom Interactive Learning Tool on Biological Science for Junior High School Students](https://dl.acm.org/doi/10.1145/3337682.3337700)** 
 In this research an iOS based augmented reality app was created to aid junior high school students in biology by visualizing biological figures in real life. Features of the app were determined by interviewing two biology course teachers and one class adviser. The app was built for iOS using Xcode along with other tools- ARKit, SceneKit, and SiriKit. Some mention worthy features of the app were,  
@@ -199,5 +213,5 @@ The existing method of teaching biology and their inadequacies were inquired fro
 - Participants were well-acquainted with the use of technology for studying such as- presentation slides, online videos.  
 - App runs on iOS based devices only.  
 
-
+<br>
   
