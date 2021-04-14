@@ -240,7 +240,7 @@ This paper talks about a mobile AR system that allows children to creatively bui
 - We can understand the step-by-step implementation process as it is described in detail in section 4.
 - The study has all the theoretical knowledge required for conceptualizing and understanding the intricate workings of such a system.
 - If we want to add the feature of letting our users interact with the generated 3D objects, we can use this paper as our reference.
-## Shortcomings of the study:
+### Shortcomings of the study:
 - The authors provide very little information about the tools that were used to build the system.
 - They used vuforia SDK to detect and track the images, whereas we were planning to use ArCore.
 
