@@ -213,5 +213,17 @@ The existing method of teaching biology and their inadequacies were inquired fro
 - Participants were well-acquainted with the use of technology for studying such as- presentation slides, online videos.  
 - App runs on iOS based devices only.  
 
-<br>
+<be>
   
+
+# 13. **[Fun Learning with AR Alphabet Book for Preschool Children](https://www.sciencedirect.com/science/article/pii/S1877050913012313)** 
+This study describes the design and evaluation of AR technology by offering an Augmented Reality based Alphabet book for teaching preschool children in a fun and interactive manner. Usually, teaching young children sometimes becomes very difficult as their focus on learning differs from that of the older adult. The AR Alphabet Book was created to enhance existing alphabet learning by utilizing AR technology and being different from the traditional interface method to grab students' attention to learn various things faster and in a natural manner.
+For developing the book, ARToolkit was used, which is a library software for developing AR applications. The user will require a computer to run the software, a webcam to capture and track images of the pattern markers, and a computer monitor to display the virtual model viewed as overlaid over the pattern markers. The AR Alphabet Book mainly comprises of two sections:
+- Alphabet Introduction section: The users can view both letters' cases and learn simple vocabularies of words start with the respective alphabet letter in an augmented manner. This section also provides pronunciations of each alphabet and words.
+- Exercise section: Two puzzle games were provided to guess a letter name so that students can review what they have learned. 
+A class of 15 five-year-old students was recruited to perform the observational study, and the students were asked to rate on five short and simple questions survey. 
+
+### Shortcoming of the study: 
+- The only drawback was that the application was limited to its platform, making the system less user-friendly. 
+
+<br>
