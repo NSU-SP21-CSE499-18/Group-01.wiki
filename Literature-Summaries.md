@@ -229,3 +229,20 @@ A class of 15 five-year-old students was recruited to perform the observational 
 - The only drawback was that the application was limited to its platform, making the system less user-friendly. 
 
 <br>
+
+
+# 14. **[MagicToon: A 2D-to-3D Creative Cartoon Modeling System with Mobile AR](https://ieeexplore.ieee.org/document/7892247)**
+This paper talks about a mobile AR system that allows children to creatively build 3D cartoon scenes from their own 2D drawings on paper. The 3D cartoon generated from the 2D drawing is automatically overlaid into the real world. This system also allows the user (children)  to author more complex scenes by placing multiple registered drawings simultaneously. The whole system was built by keeping two things in mind.
+- Generating 3D texture cartoon models by fully leveraging children’s drawing skills in the real world while requiring minimum inputs.
+- Providing the children the opportunity to author their own creative cartoon scene in an AR environment easily through some simple multi-finger gesture.
+### Positive outcome of the study:
+- The authors broke down the workflow of the system in section 3. Which can be used to understand how the whole system has been engineered to work.
+- We can understand the step-by-step implementation process as it is described in detail in section 4.
+- The study has all the theoretical knowledge required for conceptualizing and understanding the intricate workings of such a system.
+- If we want to add the feature of letting our users interact with the generated 3D objects, we can use this paper as our reference.
+## Shortcomings of the study:
+- The authors provide very little information about the tools that were used to build the system.
+- They used vuforia SDK to detect and track the images, whereas we were planning to use ArCore.
+
+
+<br>
