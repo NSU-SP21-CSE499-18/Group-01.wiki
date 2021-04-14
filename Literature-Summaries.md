@@ -223,7 +223,7 @@ For developing the book, ARToolkit was used, which is a library software for dev
 - Exercise section: Two puzzle games were provided to guess a letter name so that students can review what they have learned. 
 A class of 15 five-year-old students was recruited to perform the observational study, and the students were asked to rate on five short and simple questions survey. 
 ### Positive outcomes of the study:
-- Draws the attention of the students towards learning by developing the traditional learning methods
+- Draws the attention of the students towards learning by developing the traditional learning methods.
 - Engage students with the beneficial side of the usage of different modern technologies. 
 ### Shortcoming of the study: 
 - The only drawback was that the application was limited to its platform, making the system less user-friendly. 
