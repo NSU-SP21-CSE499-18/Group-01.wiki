@@ -247,7 +247,7 @@ This paper talks about a mobile AR system that allows children to creatively bui
 
 <br>
 
-# 15. **[Meta-Review of Augmented Reality in Education:](https://ieeexplore.ieee.org/document/8534888)**
+# 15. **[Meta-Review of Augmented Reality in Education](https://ieeexplore.ieee.org/document/8534888)**
 In this paper, the authors presented an elaborate study on how Augmented Reality is enhancing multiple fields of education by reviewing eight different papers. Some of the fields of education mentioned are physics, library, ecology, and astrology. This paper also describes how the AR technology implementation in education has changed over the years, due to the very frequent research conducted in this field. It is mentioned in this paper that Marker-based AR systems are more stable and effective compared to a marker-less tracking system. One of the papers had a literature review that had some interesting findings, which is, AR learning games and learning contents seemed to have lessened the amount of interaction among the learners. There were many other useful findings the authors got by reviewing these papers, some of them are:
 - A contradictory conclusion was found, while some literature claiming AR reduces cognitive load and others claiming AR increases cognitive load.
 - Another study found that one of the limitations of AR education settings is the teacher's group. This is because most of the existing AR education based app does not have an easy way to modify or add new content.
