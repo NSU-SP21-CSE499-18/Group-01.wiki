@@ -261,3 +261,28 @@ In this paper, the authors presented an elaborate study on how Augmented Reality
 - There was hardly any technical knowledge about making an AR system present in the paper.
 
 <br>
+
+# 16. **[Creating interactive physics education books with augmented reality](https://dl.acm.org/doi/10.1145/2414536.2414554)**
+In this paper, a framework was presented for creating educational Augmented Reality books that overlay virtual content over actual book pages. The framework provides supports for: 
+- Distinct types of user interactions
+- Model and texture animations
+- Improved marker design for educational books
+
+Using this framework, three books were also created to teach the concepts of magnetism based on Level 2 NCEA Physics material. The books were designed in a way that each page has text and diagrams related to the topic. A handheld AR device connected to a PC was needed to view the augmented contents of the book. 
+### AR Framework
+Mainly, the framework was developed to make the development of the AR book more effortless. It was written in C++ and designed to run on Windows operating system only. The critical components of the framework are listed below: 
+- Viewpoint Tracking:  I handled the calculation of the position of the user's camera relative to the AR book pages and then used this to overlay the virtual graphics in the AR view with the correct perspective. ARToolkit was used in the framework for tracking.
+- Graphics Rendering: It defines 3D scenes as a graph of different nodes. OpenSceneGraph (OSG) was responsible for graphics rendering in this framework.
+- Interactivity: For interactivity features, the user can build or use build-in-interaction by extending the framework's 'Page' class.
+- Scene Creation: Handles the AR scenes shown on the pages of the book or the targeted surface. The process consists of creating the 3D content in a 3D modeling program and then exporting it to one of the formats compatible with OSG.
+An observational study was performed where ten female secondary school-aged students from Year 10 (aged 13 to 15 years) participated in the study along with their science teacher.
+
+### Positive outcome of the study:
+- The framework provides supports for massive AR application development effortlessly.
+- Viewing 3D complex diagrams and interacting with them helps students understand and build a solid concept of that particular subject efficiently.
+
+### Shortcomings of the study:
+- The framework is not platform-independent as it only works on Windows operating system.
+- The observational study was performed on a minimal number of participants. 
+
+<br>
