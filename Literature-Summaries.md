@@ -297,7 +297,7 @@ The potential application of AR was divided into six classes:
 - **Annotation and Visualization:** Hand-held display could provide information about the contents of library shelves as the user walks around the library.
 - **Military Aircraft Navigation and Targeting:** Military aircraft and helicopters have used head-up displays (HUDs) and helmet-mounted sights (HMS) to superimpose vector graphics upon the pilot's view of the real world.
 
-The errors and limiting factors that were faced that time and still we may need to overcome: 
+In this paper, several limitations of the augmented reality system were also discussed. The errors and limiting factors that were faced that time and still we may need to overcome: 
 - The Registration Problem
 - Distortion in the Optics
 - Incorrect Viewing Parameters.
