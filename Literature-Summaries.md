@@ -331,3 +331,16 @@ In this paper, the authors tried to evaluate the usability and user experience o
 - There was very little information present in the paper about the tools used to build the application.
 <br>
 
+# 19. **[Synchronized AR Environment for Multiple Users Using Animation Markers](https://dl.acm.org/doi/10.1145/2671015.2671128)**
+In this paper, the authors talk about an AR system that allows multiple users to concurrently see and share AR contents triggered by proposed animation markers with time sequence information. This system requires synchronization in order for the users to concurrently see and sare AR contents and building such a system can be really complicated. Hence, the authors proposed an animation marker that can transmit temporal (frame) information among the users for visualizing a synchronized AR environment. The author proposed the animation marker to be on a large display (main panel) from which tablet PCs and smartphones (sub-panels) can get synchronized AR experience. This system does not require the users to transmit temporal information, position, and pose among themselves because the marker itself can transmit these pieces of information to the users.
+
+### Positive outcome of the study:
+- Got to learn there are two ways of designing a synchronized AR environment.
+- Was able to get a brief overview of a simple synchronized AR environment system.
+- Reading this paper led me to believe if we were to integrate this feature into our application, according to this paper we would have to take the complicated approach. Where users themselves have to transmit the information such as transmit temporal information, position, and pose among themselves.
+
+### Shortcomings of the study:
+- There was no information present in the paper about the tools used to build the application.
+- The authors provided very little information on the other approach of making a Synchronized AR environment for multiple users.
+- The study did not have elaborate information on the system architecture.  
+<br>
