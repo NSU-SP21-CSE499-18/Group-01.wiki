@@ -296,6 +296,7 @@ The potential application of AR was divided into six classes:
 - Entertainment: Several exhibitors of that time showed "Virtual Sets" that merge real actors with virtual backgrounds, in real-time and 3D.
 - Annotation and Visualization: Hand-held display could provide information about the contents of library shelves as the user walks around the library.
 - Military Aircraft Navigation and Targeting: Military aircraft and helicopters have used head-up displays (HUDs) and helmet-mounted sights (HMS) to superimpose vector graphics upon the pilot's view of the real world.
+
 The errors and limiting factors that were faced that time and still we may need to overcome: 
 - The Registration Problem
 - Distortion in the Optics
@@ -303,6 +304,7 @@ The errors and limiting factors that were faced that time and still we may need 
 - Errors in the Tracking System
 - Mechanical Misalignments
 - Dynamic Errors
+
 Augmented reality was far behind virtual environments in maturity. Very few commercial vendors used to sell complete, turnkey virtual environment systems. However, no commercial vendor was available to sell HMD-based augmented reality systems. A few monitor-based "virtual set" systems were available, but systems were primarily found in academic and industrial research laboratories in the past AR. Now, the situation has changed, and AR technology has been matured enough to make them convenient for simple hand-held devices such as mobile phones.
 
 **Note:** Generally, a survey paper does not present new results. This paper was published in 1997 by Ronald T. Azuma, and so far, it has been cited over 12000 times. Almost every paper we have summarized cited this paper.
