@@ -286,3 +286,24 @@ An observational study was performed where ten female secondary school-aged stud
 - The observational study was performed on a minimal number of participants. 
 
 <br>
+
+# 17. **[A Survey of Augmented Reality](https://direct.mit.edu/pvar/article/6/4/355/18336/A-Survey-of-Augmented-Reality)**
+This paper surveys the field of augmented reality (AR), in which 3D virtual objects are integrated into a 3D natural environment in real-time. It also analyzes state-of-the-art augmented reality, describes the work performed at many different sites and explains the issues and problems encountered when building augmented reality systems. As it was a survey or review paper, it did not present any new research results. The contribution came from consolidating existing information from many sources and publishing an extensive bibliography of papers in this field.
+The potential application of AR was divided into six classes:
+- Medical Visualization: AR can be a training aid for surgery if patients data can be collected.
+- Maintenance and Repair: Instructions might be easier to understand if they were available, not as manuals with text and pictures, but rather as 3D drawings superimposed upon the actual equipment, showing step-by-step the tasks that need to be done and how to do them.
+- Robot path planning: Instead of controlling the robot directly, it may be more simplistic to maintain a virtual version of the robot instead.
+- Entertainment: Several exhibitors of that time showed "Virtual Sets" that merge real actors with virtual backgrounds, in real-time and 3D.
+- Annotation and Visualization: Hand-held display could provide information about the contents of library shelves as the user walks around the library.
+- Military Aircraft Navigation and Targeting: Military aircraft and helicopters have used head-up displays (HUDs) and helmet-mounted sights (HMS) to superimpose vector graphics upon the pilot's view of the real world.
+The errors and limiting factors that were faced that time and still we may need to overcome: 
+- The Registration Problem
+- Distortion in the Optics
+- Incorrect Viewing Parameters.
+- Errors in the Tracking System
+- Mechanical Misalignments
+- Dynamic Errors
+Augmented reality was far behind virtual environments in maturity. Very few commercial vendors used to sell complete, turnkey virtual environment systems. However, no commercial vendor was available to sell HMD-based augmented reality systems. A few monitor-based "virtual set" systems were available, but systems were primarily found in academic and industrial research laboratories in the past AR. Now, the situation has changed, and AR technology has been matured enough to make them convenient for simple hand-held devices such as mobile phones.
+
+**Note:** Generally, a survey paper does not present new results. This paper was published in 1997 by Ronald T. Azuma, and so far, it has been cited over 12000 times. Almost every paper we have summarized cited this paper.
+<br>
