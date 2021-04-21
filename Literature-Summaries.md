@@ -309,3 +309,25 @@ Augmented reality was far behind virtual environments in maturity. Very few comm
 
 **Note:** Generally, a survey paper does not present new results. This paper was published in 1997 by Ronald T. Azuma, and so far, it has been cited over 12000 times. Almost every paper we have summarized cited this paper.
 <br>
+
+# 18. **[Evaluating the usability and acceptance of an AR app in learning Chemistry for Secondary Education](https://dl.acm.org/doi/10.1145/3233824.3233838)**
+In this paper, the authors tried to evaluate the usability and user experience of an augmented reality application made for teaching chemistry in high school. The authors claimed that the integration of text recognition enabled the application to process information at runtime to generate the AR contents in the context of the recognized text, made the application unique from the rest of AR-Chemistry books out there. According to the authors the application consisted of three modules.
+
+- **Electronic Configuration:** It used a periodic table as the target. When the mobile device is focused on the target, a virtual image of the Periodic table would appear on the screen. Then the users can select any of the elements on the virtual periodic table to see an animated electronic configuration of the element. 
+- **Element Detection:** It uses a small window to focus on printed texts to check whether the text or the symbol of the element can be recognized by the preconfigured dictionary of elements. Upon the recognition of the element, the application displayed its name, atomic number, valence, element type and atomic configuration.
+- **Molecular Geometry:** This module is based on Lewis Theory. The geometry is calculated using the theory and shown to the user. The user can then interact in 3D with the touchpad provided at the bottom of the screen.
+
+**The authors used four tasks to evaluate the usability and user experience:**
+- In the first task, the user had to focus on the target to trigger the periodic table to pop-u[p on the screen.
+- The second task required the user to focus the mobile camera on a printed text that denotes the chemical name of the element in order for the screen to show the basic information about the element.
+- The third task was about writing a chemical formula of a compound in the app, in order to see a 3D structure of the molecule on the screen along with other information.
+- The fourth task required the user to focus the camera on some chemical formulas in order for the screen to show two molecular structures simultaneously. The users also had to rotate the structures 180 degrees along the Y-axis using their fingers. 
+
+### Positive outcome of the study:
+- The paper had extensive information and directives on how to conduct a study on usability and user experience.
+- They used twelve high-school students to conduct the study where they had almost equal numbers of men and women. Which led to understanding that women were a bit faster than men while executing the tasks.
+- A performance difference between IOS devices and Android devices was detected. 
+### Shortcomings of the study:
+- There was very little information present in the paper about the tools used to build the application.
+<br>
+
